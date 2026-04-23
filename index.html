@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>500 টাকা জিতুন - CEO Game</title>
+<style>
+body{background:#0f0f0f;color:white;font-family:Arial;text-align:center;margin:0;padding:20px}
+.box{background:#1a1a1a;padding:30px;border-radius:15px;border:2px solid #00ff88;max-width:400px;margin:50px auto}
+button{background:#00ff88;color:black;border:none;padding:15px 30px;font-size:20px;font-weight:bold;border-radius:10px;cursor:pointer;margin-top:20px}
+h1{color:#00ff88}#timer{font-size:24px;color:#ff4444;margin:15px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>🎯 500 টাকা চ্যালেঞ্জ</h1>
+<p>3 সেকেন্ডে বাটনে ক্লিক করতে পারলে 500 টাকা আপনার!</p>
+<div id="timer">Ready?</div>
+<button onclick="startGame()" id="btn">START GAME</button>
+<p style="font-size:12px;margin-top:30px">CEO Srabon Aesthetic</p>
+</div>
+<script>
+var adLink="https://www.profitablecpmratenetwork.com/kc4r15mash?key=2e41d7751bdc49f01f4dad215e64e133";
+function startGame(){
+document.getElementById("btn").innerText="WAIT...";
+let time=3;
+let countdown=setInterval(function(){
+document.getElementById("timer").innerText=time+" সেকেন্ড";
+time--;
+if(time<0){
+clearInterval(countdown);
+document.getElementById("timer").innerText="CLAIM NOW!";
+document.getElementById("btn").innerText="500 টাকা নিন";
+document.getElementById("btn").onclick=function(){
+window.open(adLink,"_blank");
+document.getElementById("timer").innerText="চেক করুন! টাকা আসতেছে...";
+}
+}
+},1000);
+}
+</script>
+</body>
+</html>
